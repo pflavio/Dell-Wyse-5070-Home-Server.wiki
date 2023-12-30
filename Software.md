@@ -1,1 +1,1 @@
-Software
+In this section I'm detailing the software used to build my home server.
