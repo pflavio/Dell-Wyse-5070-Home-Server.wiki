@@ -1,1 +1,1 @@
-USB flash drive
+In order to use Unraid you need a 'name-brand' USB flash drive that is at least 2 GB in size. The upper limit of 32 GB is no longer correct (except for the manual installation method maybe). I used an old [SanDisk Ultra Dual Drive USB Type-C flash drive](https://www.westerndigital.com/products/usb-flash-drives/sandisk-ultra-dual-drive-m30-usb-3-1-type-c?sku=SDDDC2-064G-A46) I had laying around.
