@@ -1,8 +1,8 @@
 # [Home](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki)
 # [Hardware](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Hardware)
-* ## Thin client
-* ## USB flash drive
-* ## Storage upgrade
-* ## RAM upgrade
-# Software
-* ## Unraid
+* ## [Thin client](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Thin-client)
+* ## [USB flash drive](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/USB-flash-drive)
+* ## [Storage upgrade](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Storage-upgrade)
+* ## [RAM upgrade](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/RAM-upgrade)
+# [Software](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Software)
+* ## [Unraid](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Unraid)
