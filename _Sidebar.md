@@ -6,5 +6,5 @@
 * ## [RAM upgrade](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/RAM-upgrade)
 # [Software](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Software)
 * ## [Unraid](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Unraid)
-
+# [Set‐up and how‐to‐guide](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Set%E2%80%90up-and-how%E2%80%90to%E2%80%90guide)
 # [Sources](https://github.com/pflavio/Dell-Wyse-5070-Home-Server/wiki/Sources)
