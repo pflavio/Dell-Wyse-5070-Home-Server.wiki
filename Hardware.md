@@ -1,1 +1,1 @@
-Hardware
+In this section I'm detailing the hardware used to build my home server.
