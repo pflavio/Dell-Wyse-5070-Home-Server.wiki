@@ -17,6 +17,8 @@ By pressing F2 (some machines require F12 as well) I entered the BIOS (no passwo
 
 <img src="https://github.com/pflavio/Dell-Wyse-5070-Home-Server/assets/151925154/23560e51-825d-4a85-9324-9cec10af45fc" width=30% height=30%>
 
+<img src="https://github.com/pflavio/Dell-Wyse-5070-Home-Server/assets/151925154/31f3930f-b166-4efd-8d73-3cb6912ccbb0" width=30% height=30%>
+
 # Disassemble the machine
 Turn the computer off and remove all cables. Using a screwdriver I unscrewed the single black screw between the four USB ports and the power cable hook on the back. Next, sort of slide the case off carefully to reveal the interior.
 
@@ -51,8 +53,12 @@ On your computer (not the thin client) [download](https://unraid.net/download) t
 # Set boot order
 In the BIOS on your thin client, navigate to General - Boot sequence and make sure USB is the top option (use the arrows). Restart the machine.
 
+<img src="https://github.com/pflavio/Dell-Wyse-5070-Home-Server/assets/151925154/923094d7-6688-4619-b24e-939cb050d781" width=30% height=30%>
+
 # Run Unraid
 If the boot order was correct, you will now see Unraid starting up.
+
+<img src="https://github.com/pflavio/Dell-Wyse-5070-Home-Server/assets/151925154/dd889cff-4e0f-4e25-b3b3-f4f6bc80a66c" width=30% height=30%>
 
 # Setting up Unraid
 You have two options now:
