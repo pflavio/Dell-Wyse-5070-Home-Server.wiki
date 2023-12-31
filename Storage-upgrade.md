@@ -1,1 +1,3 @@
 When I got it, my thin client had only 16 GB of internal storage. Since one of the purposes was to use it as a network storage, I wanted to increase the available storage space. I opted for the [Western Digital WD Blue SA510 SATA SSD M.2 2280 internal SSD](https://www.westerndigital.com/products/internal-drives/wd-blue-sa510-sata-m-2-ssd?sku=WDS100T3B0B) with a capacity of 1 TB that I purchased for around 70 Euro including shipping (Dec 2023). Attention: this machine does _**not**_ support NVME SSD, only M.2 SATA SSD.
+
+<img src="https://github.com/pflavio/Dell-Wyse-5070-Home-Server/assets/151925154/473dd1c7-fd03-46b5-8415-d8d2e78fafd7" width=50% height=50%>
